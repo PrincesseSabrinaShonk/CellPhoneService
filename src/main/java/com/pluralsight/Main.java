@@ -1,17 +1,39 @@
 package com.pluralsight;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        Scanner scanner = new Scanner(System.in);
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        CellPhone phone = new CellPhone();
+        // Prompt user for input and collect cell phone information // serial number
+        System.out.print  ("What is the serial number:? ");
+        int serialNumber = scanner.nextInt();
+        scanner.nextLine();
+
+       // let's print the model
+        System.out.print("What model is the phone:? ");
+        String model = scanner.nextLine();
+
+        // let's print the carrier
+        System.out.print("Who is the carrier:? ");
+        String carrier = scanner.nextLine();
+
+        // let's prompt the user for their phone number
+        System.out.print("What is the phone number:? ");
+        String phoneNumber = scanner.nextLine();
+
+        // let's ask eho is the owner
+        System.out.print("Who is the owner? ");
+        String owner = scanner.nextLine();
+
+
+
+
+
+
+
     }
+
 }
