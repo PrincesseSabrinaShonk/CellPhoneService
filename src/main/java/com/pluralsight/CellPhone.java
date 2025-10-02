@@ -15,8 +15,8 @@ package com.pluralsight;
          carrier = "";
          phoneNumber = "";
          owner = "";
-
      }
+
      // Getting a getter method
      public int getSerialNumber() {
          return serialNumber;
@@ -59,7 +59,14 @@ package com.pluralsight;
          this.owner = owner;
 
 
+     }
+
+     public void dial(String phoneNumberToCall) {
+         System.out.println(owner + "phone(" + phoneNumber + ") is calling " + phoneNumber);
+         System.out.println("ring!");
+         System.out.println("ring!");
+         System.out.println("ring!");
 
      }
- }
 
+ }
