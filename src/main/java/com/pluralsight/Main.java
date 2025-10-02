@@ -38,12 +38,17 @@ public class Main {
 
         myPhone.setOwner(owner);
 
+
         //display it:
         display(myPhone);
 
-
         myPhone.dial("555-555-5555");
 
+        CellPhone yourPhone = new CellPhone( 1234,
+                "pixel",
+                "fi",
+                "555-321-4585 ",
+                "Sabrina");
     }
 
     private static void display(CellPhone phone){
@@ -53,9 +58,6 @@ public class Main {
         System.out.println("  Model:  " + phone.getModel());
         System.out.println("  Number: " + phone.getPhoneNumber());
 
-
-
         }
-
 
     }
