@@ -28,12 +28,28 @@ public class Main {
         System.out.print("Who is the owner? ");
         String owner = scanner.nextLine();
 
+        phone.setOwner(owner);
+        phone.dial("855-226-1516");
+
+        // Moved outside the main method
+        // Use setters to assign user input to the CellPhone object
+        phone.setSerialNumber(serialNumber);
+        phone.setModel(model);
+        phone.setCarrier(carrier);
+        phone.setPhoneNumber(phoneNumber);
+        phone.setOwner(owner);
 
 
+        // Display the cell phone information using getters
+        System.out.println("\n--- Cell Phone Info ---");
+        System.out.println("Serial Number: " + phone.getSerialNumber());
+        System.out.println("Model: " + phone.getModel());
+        System.out.println("Carrier: " + phone.getCarrier());
+        System.out.println("Phone Number: " + phone.getPhoneNumber());
+        System.out.println("Owner: " + phone.getOwner());
 
 
+        }
 
 
     }
-
-}
